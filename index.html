@@ -1,164 +1,117 @@
-
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="NEXORA: recomendaciones, comparativas y guías de tecnología y gaming.">
-  <title>NEXORA | Tecnología & Gaming</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Market Lender's: descubre productos digitales, tecnología, gaming y herramientas útiles para tu día a día.">
+  <meta name="theme-color" content="#f36b12">
+  <title>Market Lender's | Compras en línea fáciles y confiables</title>
+  <link rel="icon" type="image/png" href="assets/market-lenders-logo.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="#inicio">
-    <span>NEXORA<small>TECH & GAMING</small></span>
-  </a>
-  <button class="menu-toggle" aria-label="Abrir menú">☰</button>
-  <nav id="nav">
-    <a href="#productos">Productos</a>
-    <a href="#guias">Guías</a>
-    <a href="#nosotros">Sobre NEXORA</a>
-  </nav>
-</header>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Market Lender's, inicio">
+      <img src="assets/market-lenders-logo.png" alt="Logotipo de Market Lender's">
+      <span>Market <b>Lender's</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#categorias">Categorías</a>
+      <a href="#destacados">Destacados</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
+  </header>
 
-<main>
-<section class="hero" id="inicio">
-  <div class="hero-copy">
-    <p class="eyebrow">TECNOLOGÍA · GAMING · BUENAS DECISIONES</p>
-    <h1>Encuentra tu<br><span>próximo upgrade.</span></h1>
-    <p class="lead">Recomendaciones claras de gadgets, periféricos y equipo gaming para elegir con más criterio.</p>
-    <a class="button" href="#productos">Explorar selecciones ↗</a>
-  </div>
-  <div class="hero-art">
-    <div class="device monitor">
-      <div class="screen">NEXORA</div>
-    </div>
-  </div>
-</section>
-
-<section class="trust">
-  <div><b>01</b><span>Selecciones enfocadas</span></div>
-  <div><b>02</b><span>Comparativas fáciles</span></div>
-  <div><b>03</b><span>Decisiones informadas</span></div>
-</section>
-
-<section class="section" id="productos">
-  <div class="section-head">
-    <div>
-      <p class="eyebrow">NUESTRO RADAR</p>
-      <h2>Productos destacados</h2>
-    </div>
-    <p>Ideas para tu setup, escritorio y experiencia de juego.</p>
-  </div>
-
-  <div class="filters">
-    <button class="filter active" data-filter="todos">Todo</button>
-    <button class="filter" data-filter="gaming">Gaming</button>
-    <button class="filter" data-filter="tech">Tecnología</button>
-    <button class="filter" data-filter="setup">Setup</button>
-  </div>
-
-  <div class="products">
-    <article class="product-card" data-category="gaming">
-      <div class="product-visual visual-purple"><span>🎧</span></div>
-      <div class="product-info">
-        <p class="tag">GAMING</p>
-        <h3>Audífonos para jugar</h3>
-        <p>Compara comodidad, micrófono y compatibilidad.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-art" src="assets/market-lenders-banner.webp" alt="Banner de Market Lender's: compras en línea fáciles y confiables">
+      <div class="hero-copy">
+        <span class="eyebrow">TU ESPACIO DE COMPRAS EN LÍNEA</span>
+        <h1>Encuentra algo que<br><span>te impulse.</span></h1>
+        <p>Explora herramientas digitales, tecnología y productos para aprender, crear y disfrutar.</p>
+        <a class="primary-button" href="#destacados">Explorar ahora <span aria-hidden="true">→</span></a>
       </div>
-    </article>
+    </section>
 
-    <article class="product-card" data-category="setup">
-      <div class="product-visual visual-blue"><span>⌨</span></div>
-      <div class="product-info">
-        <p class="tag">SETUP</p>
-        <h3>Teclados mecánicos</h3>
-        <p>Explora formatos y características.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+    <section class="intro section-wrap">
+      <div>
+        <span class="eyebrow">MARKET LENDER'S</span>
+        <h2>Compras en línea fáciles y confiables</h2>
       </div>
-    </article>
+      <p>Reunimos recomendaciones y recursos de distintas categorías para ayudarte a descubrir opciones que se adapten a tus intereses.</p>
+    </section>
 
-    <article class="product-card" data-category="gaming">
-      <div class="product-visual visual-orange"><span>🖱</span></div>
-      <div class="product-info">
-        <p class="tag">GAMING</p>
-        <h3>Mouse gaming</h3>
-        <p>Ten en cuenta forma, peso y conexión.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+    <section class="section-wrap" id="categorias">
+      <div class="section-heading">
+        <div><span class="eyebrow">EXPLORA</span><h2>Compra por categoría</h2></div>
+        <p>Elige el espacio que te interesa.</p>
       </div>
-    </article>
-
-    <article class="product-card" data-category="tech">
-      <div class="product-visual visual-green"><span>🔌</span></div>
-      <div class="product-info">
-        <p class="tag">TECNOLOGÍA</p>
-        <h3>Hubs USB</h3>
-        <p>Amplía conexiones para tus dispositivos.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+      <div class="category-grid">
+        <a class="category-card" href="#destacados" data-category-link="Tecnología">
+          <span class="category-icon">⌘</span><h3>Tecnología</h3><p>Herramientas y recursos tecnológicos.</p><span class="card-arrow">Explorar →</span>
+        </a>
+        <a class="category-card" href="#destacados" data-category-link="Gaming">
+          <span class="category-icon">◈</span><h3>Gaming</h3><p>Accesorios, entretenimiento y recursos gamer.</p><span class="card-arrow">Explorar →</span>
+        </a>
+        <a class="category-card" href="#destacados" data-category-link="Setup">
+          <span class="category-icon">▣</span><h3>Setup</h3><p>Ideas y complementos para tu espacio.</p><span class="card-arrow">Explorar →</span>
+        </a>
       </div>
-    </article>
+    </section>
 
-    <article class="product-card" data-category="setup">
-      <div class="product-visual visual-pink"><span>▤</span></div>
-      <div class="product-info">
-        <p class="tag">SETUP</p>
-        <h3>Mousepads</h3>
-        <p>Revisa dimensiones y superficie.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+    <section class="featured-section" id="destacados">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><span class="eyebrow">SELECCIÓN</span><h2>Descubre nuestros destacados</h2></div>
+          <p>Contenido de ejemplo: pronto añadiremos ofertas y enlaces disponibles.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filtrar por categoría">
+          <button class="filter-button active" data-filter="Todos">Todos</button>
+          <button class="filter-button" data-filter="Tecnología">Tecnología</button>
+          <button class="filter-button" data-filter="Gaming">Gaming</button>
+          <button class="filter-button" data-filter="Setup">Setup</button>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="Tecnología">
+            <div class="product-art orange-art"><span>AI</span></div>
+            <div class="product-info"><span class="product-category">TECNOLOGÍA</span><h3>Herramientas digitales</h3><p>Recursos para organizar ideas, aprender y trabajar de forma creativa.</p><a class="text-link" href="#como-funciona">Ver detalles →</a></div>
+          </article>
+          <article class="product-card" data-category="Gaming">
+            <div class="product-art dark-art"><span>GAME</span></div>
+            <div class="product-info"><span class="product-category">GAMING</span><h3>Recursos para gamers</h3><p>Descubre contenido y herramientas relacionadas con el mundo gaming.</p><a class="text-link" href="#como-funciona">Ver detalles →</a></div>
+          </article>
+          <article class="product-card" data-category="Setup">
+            <div class="product-art light-art"><span>SETUP</span></div>
+            <div class="product-info"><span class="product-category">SETUP</span><h3>Mejora tu espacio</h3><p>Ideas y soluciones para crear un entorno cómodo y funcional.</p><a class="text-link" href="#como-funciona">Ver detalles →</a></div>
+          </article>
+        </div>
+        <p class="demo-note">Las tarjetas son demostrativas y todavía no contienen ofertas ni enlaces de afiliado activos.</p>
       </div>
-    </article>
+    </section>
 
-    <article class="product-card" data-category="tech">
-      <div class="product-visual visual-dark"><span>⌁</span></div>
-      <div class="product-info">
-        <p class="tag">TECNOLOGÍA</p>
-        <h3>Soportes para monitor</h3>
-        <p>Organiza tu espacio de trabajo.</p>
-        <a class="product-link" href="#" rel="nofollow sponsored">Ver en Amazon ↗</a>
+    <section class="how-section section-wrap" id="como-funciona">
+      <div class="how-copy"><span class="eyebrow">SENCILLO Y TRANSPARENTE</span><h2>¿Cómo funciona?</h2><p>Market Lender's comparte recomendaciones y enlaces hacia plataformas externas. Cuando visites una oferta, la compra y el servicio se gestionan directamente en la plataforma correspondiente.</p></div>
+      <div class="steps">
+        <div class="step"><b>01</b><div><h3>Explora</h3><p>Revisa las categorías y recomendaciones.</p></div></div>
+        <div class="step"><b>02</b><div><h3>Conoce</h3><p>Lee la información disponible antes de elegir.</p></div></div>
+        <div class="step"><b>03</b><div><h3>Visita la plataforma</h3><p>Consulta los detalles finales en el sitio del proveedor.</p></div></div>
       </div>
-    </article>
-  </div>
-</section>
+    </section>
 
-<section class="section" id="guias">
-  <p class="eyebrow">ANTES DE COMPRAR</p>
-  <h2>Guías para elegir mejor</h2>
-  <div class="guide-grid">
-    <article>
-      <h3>Audífonos gaming</h3>
-      <p>Comodidad, micrófono y compatibilidad.</p>
-    </article>
-    <article>
-      <h3>Planifica tu setup</h3>
-      <p>Espacio, ergonomía y cableado.</p>
-    </article>
-    <article>
-      <h3>USB-C y compatibilidad</h3>
-      <p>Identifica puertos antes de comprar.</p>
-    </article>
-  </div>
-</section>
+    <section class="cta">
+      <div><span class="eyebrow">DESCUBRE MÁS</span><h2>Tu próxima buena elección<br>puede comenzar aquí.</h2></div>
+      <a class="primary-button" href="#categorias">Ver categorías <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
 
-<section class="about section" id="nosotros">
-  <div>
-    <p class="eyebrow">¿QUÉ ES NEXORA?</p>
-    <h2>Menos ruido.<br><span>Mejores elecciones.</span></h2>
-  </div>
-  <p>NEXORA es un proyecto de recomendaciones enfocado exclusivamente en tecnología y gaming. Nuestro objetivo es comparar características y ayudar a descubrir equipo útil.</p>
-</section>
-</main>
-
-<footer>
-  <span>NEXORA · TECH & GAMING</span>
-  <p>© 2026 NEXORA. Proyecto independiente.</p>
-  <p class="disclosure">
-    Aviso de afiliación: Como asociado de Amazon,
-    puedo obtener ingresos por compras que cumplan
-    los requisitos.
-  </p>
-</footer>
-
-<script src="app.js"></script>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">Market <b>Lender's</b></a>
+    <p>Compras en línea fáciles y confiables.</p>
+    <p class="disclosure">Aviso de afiliación: algunos enlaces de este sitio podrán ser enlaces de afiliado. Si realizas una compra o registro mediante ellos, podríamos recibir una comisión, sin costo adicional para ti. Las ofertas, precios y condiciones corresponden a cada plataforma y pueden cambiar.</p>
+    <small>© <span id="year"></span> Market Lender's. Proyecto independiente.</small>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
